@@ -1,12 +1,11 @@
 ### Plotting and Linear Regression for Small Data Sets
 
-Note: this is not finished. It will be updated with tutorial style explanations and code for graphing from spreadsheet data.
+Note: this is not entirely finished. It will be updated with tutorial style explanations and code for graphing from spreadsheet data.
 
 ```python
 import matplotlib.pyplot as plt
 import numpy as np
 from scipy import stats
-import pandas as pd
 
 #Replace coordinates here with your data. Make as many coordinates as necessary.
 data_points = [[1,3],
