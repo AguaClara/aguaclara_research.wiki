@@ -5,6 +5,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from aide_design.shared.units import unit_registry as u
 
+
 def time_to_day_fraction(time):
   '''
   Parameters
@@ -27,6 +28,7 @@ def remove_notes(data):
   has_text = data.iloc[:,0].astype(str).str.contains('[a-z]', '[A-Z]')
   text_rows = list(has_text.index[has_text])
   return data.drop(text_rows)
+
 
 def plot_columns(directory, extension, start_datetime, end_datetime, x_column, y_column):
   '''
@@ -84,6 +86,7 @@ def plot_columns(directory, extension, start_datetime, end_datetime, x_column, y
   plt.grid(which = 'major')
   plt.grid(which = 'minor')
   plt.show()
+
 
 #example usage
 plot_columns('/Users/HannahSi/Desktop/AguaClara Summer/Data/','.xls', '7-16-2018 11:15', '7-17-2018 9:35', 0, 4)
